@@ -32,9 +32,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/livyson/livyson/c6195a87180bcb16fb475323368d3479a6fd9b46/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/livyson/livyson/c6195a87180bcb16fb475323368d3479a6fd9b46/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/livyson/livyson/c6195a87180bcb16fb475323368d3479a6fd9b46/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/livyson/livyson/567e69ffd38370f745f6ea006a90b569bf30b90d/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/livyson/livyson/567e69ffd38370f745f6ea006a90b569bf30b90d/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/livyson/livyson/567e69ffd38370f745f6ea006a90b569bf30b90d/pacman-contribution-graph.svg">
 </picture>
 
 </div>
