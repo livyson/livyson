@@ -18,35 +18,35 @@
   <text class="muted" x="36" y="66" font-size="13" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Languages + MySQL/NoSQL/IA by bytes · top 8</text>
 
   <circle class="halo" cx="250" cy="230" r="148" />
-  <path class="slice" d="M 251.45 92.01 A 138 138 0 1 1 118.67 272.37 L 175.77 253.95 A 78 78 0 1 0 250.82 152.00 Z" fill="#FF6600" stroke-width="2" opacity="0">
+  <path class="slice" d="M 251.45 92.01 A 138 138 0 1 1 118.61 272.19 L 175.74 253.85 A 78 78 0 1 0 250.82 152.00 Z" fill="#FF6600" stroke-width="2" opacity="0">
         <title>Java: 70.2%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 117.81 269.61 A 138 138 0 0 1 117.10 192.85 L 174.88 209.00 A 78 78 0 0 0 175.28 252.39 Z" fill="#017CEE" stroke-width="2" opacity="0">
+<path class="slice" d="M 117.75 269.43 A 138 138 0 0 1 117.12 192.76 L 174.89 208.95 A 78 78 0 0 0 175.25 252.29 Z" fill="#017CEE" stroke-width="2" opacity="0">
         <title>Python: 9.3%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.07s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 117.90 190.07 A 138 138 0 0 1 157.16 127.90 L 197.52 172.29 A 78 78 0 0 0 175.34 207.43 Z" fill="#FF694B" stroke-width="2" opacity="0">
+<path class="slice" d="M 117.93 189.98 A 138 138 0 0 1 157.13 127.93 L 197.51 172.31 A 78 78 0 0 0 175.35 207.38 Z" fill="#FF694B" stroke-width="2" opacity="0">
         <title>TypeScript: 8.9%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.14s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 159.32 125.98 A 138 138 0 0 1 196.35 102.86 L 219.68 158.14 A 78 78 0 0 0 198.74 171.20 Z" fill="#DC382D" stroke-width="2" opacity="0">
+<path class="slice" d="M 159.29 126.00 A 138 138 0 0 1 196.24 102.90 L 219.61 158.16 A 78 78 0 0 0 198.73 171.22 Z" fill="#DC382D" stroke-width="2" opacity="0">
         <title>JavaScript: 5.4%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.21s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 199.02 101.76 A 138 138 0 0 1 221.03 95.07 L 233.63 153.74 A 78 78 0 0 0 221.19 157.52 Z" fill="#FF694B" stroke-width="2" opacity="0">
+<path class="slice" d="M 198.91 101.81 A 138 138 0 0 1 220.87 95.11 L 233.54 153.76 A 78 78 0 0 0 221.12 157.54 Z" fill="#FF694B" stroke-width="2" opacity="0">
         <title>C: 3.0%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.28s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 223.86 94.50 A 138 138 0 0 1 229.15 93.58 L 238.21 152.90 A 78 78 0 0 0 235.23 153.41 Z" fill="#47A248" stroke-width="2" opacity="0">
+<path class="slice" d="M 223.70 94.53 A 138 138 0 0 1 229.09 93.59 L 238.18 152.90 A 78 78 0 0 0 235.14 153.43 Z" fill="#47A248" stroke-width="2" opacity="0">
         <title>NoSQL: 1.0%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 232.01 93.18 A 138 138 0 0 1 236.53 92.66 L 242.38 152.37 A 78 78 0 0 0 239.83 152.67 Z" fill="#4169E1" stroke-width="2" opacity="0">
+<path class="slice" d="M 231.95 93.19 A 138 138 0 0 1 236.45 92.67 L 242.34 152.38 A 78 78 0 0 0 239.80 152.67 Z" fill="#4169E1" stroke-width="2" opacity="0">
         <title>CSS: 0.9%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 242.26 92.22 A 138 138 0 0 1 248.55 92.01 L 249.18 152.00 A 78 78 0 0 0 245.62 152.12 Z" fill="#DC382D" stroke-width="2" opacity="0">
+<path class="slice" d="M 242.18 92.22 A 138 138 0 0 1 248.55 92.01 L 249.18 152.00 A 78 78 0 0 0 245.58 152.13 Z" fill="#DC382D" stroke-width="2" opacity="0">
         <title>Other: 1.1%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.56s" dur="0.4s" fill="freeze" />
       </path>
