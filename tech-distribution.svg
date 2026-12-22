@@ -18,35 +18,35 @@
   <text class="muted" x="36" y="66" font-size="13" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">Languages + MySQL/NoSQL/IA by bytes · top 8</text>
 
   <circle class="halo" cx="250" cy="230" r="148" />
-  <path class="slice" d="M 251.45 92.01 A 138 138 0 1 1 116.67 265.61 L 174.64 250.13 A 78 78 0 1 0 250.82 152.00 Z" fill="#FF6600" stroke-width="2" opacity="0">
+  <path class="slice" d="M 251.45 92.01 A 138 138 0 1 1 116.62 265.42 L 174.61 250.02 A 78 78 0 1 0 250.82 152.00 Z" fill="#FF6600" stroke-width="2" opacity="0">
         <title>Java: 71.0%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 115.96 262.81 A 138 138 0 0 1 118.55 187.99 L 175.70 206.25 A 78 78 0 0 0 174.24 248.55 Z" fill="#017CEE" stroke-width="2" opacity="0">
+<path class="slice" d="M 115.91 262.62 A 138 138 0 0 1 118.57 187.92 L 175.71 206.22 A 78 78 0 0 0 174.21 248.44 Z" fill="#017CEE" stroke-width="2" opacity="0">
         <title>Python: 9.1%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.07s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 119.46 185.24 A 138 138 0 0 1 159.23 126.05 L 198.70 171.25 A 78 78 0 0 0 176.22 204.70 Z" fill="#FF694B" stroke-width="2" opacity="0">
-        <title>TypeScript: 8.7%</title>
+<path class="slice" d="M 119.48 185.18 A 138 138 0 0 1 159.19 126.09 L 198.67 171.27 A 78 78 0 0 0 176.23 204.67 Z" fill="#FF694B" stroke-width="2" opacity="0">
+        <title>TypeScript: 8.6%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.14s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 161.43 124.17 A 138 138 0 0 1 197.63 102.32 L 220.40 157.84 A 78 78 0 0 0 199.94 170.19 Z" fill="#DC382D" stroke-width="2" opacity="0">
+<path class="slice" d="M 161.38 124.21 A 138 138 0 0 1 197.51 102.37 L 220.33 157.86 A 78 78 0 0 0 199.91 170.21 Z" fill="#DC382D" stroke-width="2" opacity="0">
         <title>JavaScript: 5.2%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.21s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 200.31 101.25 A 138 138 0 0 1 221.64 94.95 L 233.97 153.67 A 78 78 0 0 0 221.92 157.23 Z" fill="#FF694B" stroke-width="2" opacity="0">
+<path class="slice" d="M 200.19 101.30 A 138 138 0 0 1 221.47 94.98 L 233.87 153.69 A 78 78 0 0 0 221.85 157.26 Z" fill="#FF694B" stroke-width="2" opacity="0">
         <title>C: 2.9%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.28s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 224.47 94.38 A 138 138 0 0 1 229.63 93.51 L 238.49 152.85 A 78 78 0 0 0 235.57 153.35 Z" fill="#47A248" stroke-width="2" opacity="0">
+<path class="slice" d="M 224.30 94.41 A 138 138 0 0 1 229.57 93.52 L 238.45 152.86 A 78 78 0 0 0 235.47 153.36 Z" fill="#47A248" stroke-width="2" opacity="0">
         <title>NoSQL: 0.9%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 232.49 93.12 A 138 138 0 0 1 236.79 92.63 L 242.53 152.36 A 78 78 0 0 0 240.10 152.63 Z" fill="#4169E1" stroke-width="2" opacity="0">
+<path class="slice" d="M 232.43 93.12 A 138 138 0 0 1 236.72 92.64 L 242.49 152.36 A 78 78 0 0 0 240.07 152.63 Z" fill="#4169E1" stroke-width="2" opacity="0">
         <title>CSS: 0.8%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.42s" dur="0.4s" fill="freeze" />
       </path>
-<path class="slice" d="M 242.44 92.21 A 138 138 0 0 1 248.55 92.01 L 249.18 152.00 A 78 78 0 0 0 245.72 152.12 Z" fill="#DC382D" stroke-width="2" opacity="0">
+<path class="slice" d="M 242.36 92.21 A 138 138 0 0 1 248.55 92.01 L 249.18 152.00 A 78 78 0 0 0 245.68 152.12 Z" fill="#DC382D" stroke-width="2" opacity="0">
         <title>Other: 1.0%</title>
         <animate attributeName="opacity" from="0" to="1" begin="0.56s" dur="0.4s" fill="freeze" />
       </path>
@@ -68,7 +68,7 @@
 
         <circle cx="470" cy="156" r="7" fill="#FF694B" />
         <text class="fg" x="490" y="161" font-size="15" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">TypeScript</text>
-        <text class="muted" x="860" y="161" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">8.7%</text>
+        <text class="muted" x="860" y="161" text-anchor="end" font-size="14" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">8.6%</text>
         <line class="rule" x1="490" y1="170" x2="860" y2="170" stroke-width="1" />
       
 
