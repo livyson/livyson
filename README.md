@@ -45,11 +45,11 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/livyson/livyson/04916f6f94dfe00f0fdb8e714bfc9315d2a9f818/contribution-graph.svg" width="100%" alt="biweekly contribution graph" />
+<img src="https://raw.githubusercontent.com/livyson/livyson/2a5def9710c73b3253f38a448fbcea66f26344b7/contribution-graph.svg" width="100%" alt="biweekly contribution graph" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/livyson/livyson/04916f6f94dfe00f0fdb8e714bfc9315d2a9f818/activity-overview.svg" width="580" alt="activity overview" />
+<img src="https://raw.githubusercontent.com/livyson/livyson/2a5def9710c73b3253f38a448fbcea66f26344b7/activity-overview.svg" width="580" alt="activity overview" />
 
 </div>
 
@@ -59,7 +59,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/livyson/livyson/04916f6f94dfe00f0fdb8e714bfc9315d2a9f818/tech-distribution.svg" width="900" alt="technology distribution pie chart" />
+<img src="https://raw.githubusercontent.com/livyson/livyson/2a5def9710c73b3253f38a448fbcea66f26344b7/tech-distribution.svg" width="900" alt="technology distribution pie chart" />
 
 </div>
 
